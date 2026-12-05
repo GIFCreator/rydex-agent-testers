@@ -1,218 +1,178 @@
 [
   {
-    "id": "anna",
+    "id": "minh-small-android",
     "platform": "android",
-    "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Create an account and set up her first item without help.",
-    "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "profile": "Khách thuê xe 32 tuổi dùng máy Android màn hình nhỏ, cỡ chữ 130%, thích đọc kỹ thông số giá và điều khoản trước khi đặt.",
+    "goal": "Duyệt trang chủ, lọc xe ở Thuê xe, mở chi tiết xe, kiểm tra modal chọn ngày giờ react-native-calendars và báo cáo nút/nhãn bị cắt hoặc che.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
-    "id": "malik",
+    "id": "lan-a11y-200",
     "platform": "android",
-    "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
-    "locale": "en-US",
-    "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "profile": "Người dùng thị lực kém 62 tuổi, bật cỡ chữ lớn nhất 200% và tăng độ tương phản trên Android.",
+    "goal": "Đi qua 4 tab chính (Khám phá, Thuê xe, Chuyến đi, Tài khoản) và màn Học lái xe để tìm chữ đè nhau, nút dưới 44dp hoặc thiếu nhãn hỗ trợ.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
-    "id": "layla",
+    "id": "nam-fast-dark",
     "platform": "android",
-    "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
-    "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
-    "locale": "ar-EG",
-    "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "profile": "Thanh niên 24 tuổi bật Dark Mode toàn máy, hay bấm nhanh qua các bước, nhấn đúp nút đặt xe/thanh toán và bấm Back giữa luồng.",
+    "goal": "Thực hiện luồng đặt xe hoặc đề nghị giá nhanh nhất có thể, kiểm tra màu chữ Dark Mode và trạng thái khi bấm Back hoặc nhấn đúp.",
+    "locale": "vi-VN",
+    "geo": [10.7769, 106.7009],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
-    "id": "kenji",
+    "id": "hung-flaky-net",
     "platform": "android",
-    "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
-    "goal": "Finish the main task in short sessions, leaving the app and coming back.",
-    "locale": "ja-JP",
-    "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+    "profile": "Nhân viên văn phòng 29 tuổi đi chuyển vùng mạng yếu/chập chờn, hay ẩn app sang ứng dụng khác rồi quay lại.",
+    "goal": "Mở bản đồ, chi tiết xe, danh sách chuyến và nhắn tin rồi chuyển app nền/quay lại để tìm spinner kẹt vô hạn hoặc mất dữ liệu form.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
   },
   {
-    "id": "grace",
+    "id": "tuan-owner-tablet",
     "platform": "android",
-    "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Read every screen and complete one task without zooming.",
-    "locale": "en-US",
-    "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+    "profile": "Chủ xe 42 tuổi dùng máy tính bảng Android màn rộng và mắc chứng mù màu xanh-đỏ (deuteranopia).",
+    "goal": "Chuyển sang vai Chủ xe, kiểm tra màn tổng quan, danh sách xe, lịch giá, sao kê thu nhập và phân biệt trạng thái bằng icon/nhãn thay vì chỉ dựa vào màu.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
   },
   {
-    "id": "lucia",
-    "platform": "android",
-    "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
-    "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
-    "locale": "es-ES",
-    "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
-  },
-  {
-    "id": "ravi",
-    "platform": "android",
-    "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
-    "goal": "Understand what the app is for and finish one task without English.",
-    "locale": "hi-IN",
-    "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
-  },
-  {
-    "id": "olga",
-    "platform": "android",
-    "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
-    "goal": "Go through every settings screen and check that each label fits.",
-    "locale": "ru-RU",
-    "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
-  },
-  {
-    "id": "felipe",
-    "platform": "android",
-    "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
-    "goal": "Get to the main feature as fast as possible and use it twice in a row.",
-    "locale": "pt-BR",
-    "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
-  },
-  {
-    "id": "mehmet",
-    "platform": "android",
-    "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
-    "goal": "Fill every text field with Turkish characters, emoji and very long text.",
-    "locale": "tr-TR",
-    "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
-  },
-  {
-    "id": "clara",
+    "id": "huong-iphone-se",
     "platform": "ios",
-    "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
-    "goal": "Explore the app and judge whether it is worth paying for.",
-    "locale": "fr-FR",
-    "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+    "profile": "Người dùng iPhone SE màn hình nhỏ (iOS 18), cỡ chữ lớn, thường xuyên gặp tình trạng bàn phím ảo che nút bấm dưới đáy.",
+    "goal": "Mở form thương lượng giá, form đăng xe và form Học lái xe trên màn iPhone nhỏ; kiểm tra bàn phím có che nút Gửi và SafeArea đỉnh/đáy hay không.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   },
   {
-    "id": "jonas",
+    "id": "khoa-iphone-pro",
     "platform": "ios",
-    "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
-    "goal": "Complete the main task, then try to break it with odd inputs.",
-    "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+    "profile": "Lập trình viên 30 tuổi dùng iPhone 16 Pro (Dynamic Island), Dark Mode, bật Reduce Motion và đòi hỏi vuốt/đóng sheet mượt.",
+    "goal": "Kiểm tra thanh điều hướng quanh Dynamic Island, các modal/sheet, xem hợp đồng điện tử, ký tay và chuyển vai Khách/Chủ/Admin.",
+    "locale": "vi-VN",
+    "geo": [10.7769, 106.7009],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark",
+      "reduce_motion": true
+    }
   },
   {
-    "id": "noah",
+    "id": "thao-ipad",
     "platform": "ios",
-    "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
-    "goal": "Do the main task quickly between two meetings.",
-    "locale": "en-US",
-    "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "profile": "Kiểm duyệt viên chất lượng dùng iPad Air màn hình lớn với chữ trợ năng rất lớn và tăng tương phản.",
+    "goal": "Kiểm tra khả năng chạy trọn vẹn các luồng trên màn iPad theo tiêu chuẩn Apple App Review (bố cục không vỡ, nút không mất tác dụng).",
+    "locale": "vi-VN",
+    "geo": [21.0278, 105.8342],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
-    "id": "yuki",
-    "platform": "ios",
-    "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
-    "goal": "Explore everything and decide whether she would recommend it to a friend.",
-    "locale": "ja-JP",
-    "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
-  },
-  {
-    "id": "amira",
-    "platform": "ios",
-    "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
-    "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
-    "locale": "ar-SA",
-    "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
-  },
-  {
-    "id": "mateo",
-    "platform": "ios",
-    "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
-    "goal": "Use the main feature, leave the app in the middle of it, then come back.",
-    "locale": "es-MX",
-    "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
-  },
-  {
-    "id": "sven",
-    "platform": "ios",
-    "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
-    "goal": "Complete one task: every button must stay readable and reachable.",
-    "locale": "sv-SE",
-    "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
-  },
-  {
-    "id": "giulia",
-    "platform": "ios",
-    "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
-    "goal": "Read every screen, including the fine print, and check that no text is cut off.",
-    "locale": "it-IT",
-    "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
-  },
-  {
-    "id": "minjun",
-    "platform": "ios",
-    "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
-    "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
-    "locale": "ko-KR",
-    "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
-  },
-  {
-    "id": "wei",
-    "platform": "ios",
-    "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
-    "goal": "Complete the main task and check translations, dates and number formats.",
-    "locale": "zh-CN",
-    "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
-  },
-  {
-    "id": "tom",
+    "id": "web-guest-browse",
     "platform": "web",
-    "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
-    "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
-    "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "profile": "Khách vãng lai 35 tuổi mở rydex.vn trên trình duyệt điện thoại nhỏ khi chưa đăng nhập tài khoản.",
+    "goal": "Duyệt Trang chủ (/), lọc xe (/rent), mở Bản đồ (/map), vào chi tiết xe (/car/bike-honda-sh), mở Lightbox ảnh và đổi ngày trên thanh đặt xe để xem giá.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   },
   {
-    "id": "amelie",
+    "id": "web-partner-center",
     "platform": "web",
-    "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
-    "goal": "Understand the main offer and compare the options before deciding.",
-    "locale": "fr-FR",
-    "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+    "profile": "Quản lý tuyển sinh Trung tâm đào tạo lái xe mở trang https://rydex.vn/partner/driving-center bằng điện thoại Android.",
+    "goal": "Kiểm tra toàn bộ 3 khối form đăng ký trung tâm, bật/tắt mục 'Trao đổi trực tiếp', kiểm tra bảng học phí & chip không tràn ngang, và thử tab 'Tra cứu tiến độ'. Không tự giải Turnstile.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "light"
+    }
   },
   {
-    "id": "lena",
+    "id": "web-academy",
     "platform": "web",
-    "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
-    "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
-    "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+    "profile": "Học viên mới tìm nơi học bằng lái trên https://rydex.vn/driving-academy bằng iPhone màn lớn, Dark Mode và giảm chuyển động.",
+    "goal": "Chuyển đủ 3 tab của /driving-academy, lọc Trung tâm & Giáo viên, mở Cẩm nang phân hạng GPLX 2025, kiểm tra trang chi tiết trung tâm và nút dẫn sang đăng ký đối tác.",
+    "locale": "vi-VN",
+    "geo": [10.7769, 106.7009],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "dark",
+      "reduce_motion": true
+    }
   },
   {
-    "id": "arjun",
+    "id": "web-stress-input",
     "platform": "web",
-    "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
-    "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
-    "locale": "en-IN",
-    "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    "profile": "Người kiểm thử kỹ tính 38 tuổi, bật tăng tương phản trên Galaxy S24, gõ tiếng Việt đầy đủ dấu thanh/dấu nặng và chuỗi dài vào mọi ô tìm kiếm.",
+    "goal": "Kiểm tra các trang Hỗ trợ (/support, /support/safety-handbook), Ưu đãi (/promotions), thanh tìm kiếm và toàn bộ link Footer xem có tràn ngang, lỗi tiếng Việt hoặc link hỏng.",
+    "locale": "vi-VN",
+    "geo": [16.0544, 108.2022],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
   }
 ]
